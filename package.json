@@ -1,0 +1,24 @@
+{
+  "name": "recursion-project",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/Meight76/recursion-project#readme",
+  "bugs": {
+    "url": "https://github.com/Meight76/recursion-project/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Meight76/recursion-project.git"
+  },
+  "license": "ISC",
+  "author": "meight76",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "@babel/preset-env": "^7.29.7",
+    "jest": "^30.4.2"
+  }
+}
